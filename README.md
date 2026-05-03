@@ -20,7 +20,7 @@
 
 - [⚡ Part 0 — The Core Equation](#part-0--the-core-equation-agent--model--harness)
 - [🧠 Part 1 — Mental Model: What an AI Agent Actually Is](#part-1--mental-model-what-an-ai-agent-actually-is)
-- [🔄 Part 2 — The Agent Loop (the Kernel)](#part-2--the-agent-loop-the-kernel)
+- [🔄 Part 2 — The Agent Loop (the Kernel)](#-part-2--the-agent-loop-the-kernel)
 - [🛠️ Part 3 — Tools: The Agent's Hands](#part-3--tools-the-agents-hands)
 - [💭 Part 4 — Context Engineering](#part-4--context-engineering-the-brains-working-memory)
 - [💾 Part 5 — Memory (Long-Term Knowledge)](#part-5--memory-long-term-knowledge)
