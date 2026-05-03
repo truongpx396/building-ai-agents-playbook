@@ -1753,4 +1753,4 @@ Build those, and you've shipped a real agent. The rest of this guide is layering
 *"It's not a model problem. It's a configuration problem." — every team, after enough incidents.*
 
 ---
-> If you found this helpful, let me know by leaving a 👍 or a comment!, or if you think this post could help someone, feel free to share it! Thank you very much! 😃
+> If you found this helpful, let me know by leaving a ⭐ !, or if you think this post could help someone, feel free to share it! Thank you very much! 😃
